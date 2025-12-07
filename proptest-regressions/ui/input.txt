@@ -1,0 +1,7 @@
+# Seeds for failure cases proptest has generated in the past. It is
+# automatically read and these particular cases re-run before any
+# novel cases are generated.
+#
+# It is recommended to check this file in to source control so that
+# everyone who runs the test benefits from these saved cases.
+cc 6b7a2640594a87931894c271ca1d60a89d2c6533ab3073d501e3556c2e2cde04 # shrinks to valid_key = "B"

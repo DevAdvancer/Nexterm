@@ -1,0 +1,23 @@
+# Seeds for failure cases proptest has generated in the past. It is
+# automatically read and these particular cases re-run before any
+# novel cases are generated.
+#
+# It is recommended to check this file in to source control so that
+# everyone who runs the test benefits from these saved cases.
+cc e2d4e594afcf30fb2dc9ba8a1fe7ce4baa394532e174b85bd50b29ecf4242c77 # shrinks to component = "_qbkvh_vjzzr_", debug_msg = "n     d  uu st  c ro orxemgj", info_msg = "nc   jn b   go dq lq a  poz  "
+cc dcc40a650510bdf66eb981d820a88431c20b0809dd598a9ecb3e54cdda97b392 # shrinks to error_message = "   vw xyn v pbwzak  r b", status_code = 478
+cc 288206420e1411aeb2e5bc0167f0705d2bee652eb83dfbe5e0e838485767b689 # shrinks to component = "tx_v_paa___hm_f", error_msg = "  xa   u   zet", context_info = " 8kv6pbbthqg 11l2b   2r vyvz "
+cc 61b5731d05f59efd9b5cacb3e1efcc0cd3d93dcd2e635b7fdf4108a263de0f2c # shrinks to component = "_wq_oz_", debug_msg = " w dwt pu  i    pjxv  y r x ww   inpi pzwxy ", info_msg = "ebh   hmo  d  z nnh e y  pvrzr bcf pco"
+cc 3fc6e8ff213b38c69b805b34d53407a7ffd33f8cb85b966fe4673ac44c296169 # shrinks to component = "uvi", error_msg = "o eojo  decrgao jz  d   yq ux n ur vgwvvbin", context_info = "b q3o3hycta055us "
+cc be9784a1f7abed7292a90a4ab16ebf703ea9b09e8b1bed8aa55804c6dc6705e6 # shrinks to component = "kixt__xu___", error_msg = " mz dm  cw     eu  z ", context_info = "x xu4 elp ljv"
+cc b057913bb3f92c46386fe3aa7cb7f2c9d4889ab3bdd1dc991addfb377bf6bd92 # shrinks to component = "e_yrjpe", error_msg = " att r  oj  bmvrk   v    u", context_info = "77u65byx 7  7itj518"
+cc b86336f1be8a6a6888db2e231cbf1ef40ccc6a5be38b44dd6f4d6a1026781e34 # shrinks to component = "rw__", error_msg = "gbdkupju qt  ak yba ga   c ppzwwcp  psm", context_info = " 3an3l 7  f 63i 8 "
+cc 8a401b78ed0d06547ccb3e14b51f97074fcdc7dbb3dc5c3b3f05a93484eaf3c8 # shrinks to component = "mf_gq_rq_yfvi_z", error_msg = "f w   eleikwz  su rd  l", context_info = "97 4  5 j286 5x0 b gb x e"
+cc 0f3eb78a733f65f9471516cb0e1c6a94eeee034c3b7dcc0b3b61703d07d7eabb # shrinks to component = "o_nlg", error_msg = "wr vtpuww h p  g  al q   s", context_info = "ax904fbcru534r3hg 8w 95 9s  k"
+cc 76684d2acef59846ad6380d0477b1a989ffebb06dbbee2795fff10f9f273815b # shrinks to component = "_h__s_s", debug_msg = "  qpes ay cif  xn w rm    cu vz r     u   f c ", info_msg = "e  v axav kqa"
+cc 6f64af0281275050ed946b8d3401842d5135676d0948839fc2fea9dbc11bf53f # shrinks to component = "k__p_q_h_jsub", error_msg = "i zybd jyjc ue w  y  alxp   kvdn jeszb w ", context_info = "91q a1 kj  c qxc 2  h f  "
+cc 3fc8b14211b60e6af330fb746d339218122c68307c6aa1c3c37c2e2fb96154a6 # shrinks to component = "s_sa__s_", error_msg = " s lveg   uylpbqq hx w   pydnr cd  qjc", context_info = "kn k6t5p6"
+cc ba9fc40e0c10e511366029f4b773d5b99c6d1e07805c1b5ecd3b082e925b59fa # shrinks to component = "j__lmj", error_msg = "    dt  p    uqlholnl w", context_info = " d g 20v mdq 5jh hk6 h hjd55"
+cc 06a6ea21f91c589dd878647cae850a35a199839bd097d54a3fdaaa94b1df303a # shrinks to component = "__u", error_msg = "evq   rzn   lds   cj g lx yu   o ", context_info = "883i  4ht   p0u"
+cc 5b44339c1336bbea2f00732f3a6a143107276f3ae0ab72b340e3898e49ed5b1d # shrinks to component = "_a___i", error_msg = " ok e idkj sp kes eod  kc qzchq ", context_info = "9 n   4  "
+cc c92ed484300745cc77364fa1785eb3223e86578a386bdfcf6e7e42c0faebded2 # shrinks to component = "_ce_______vfpl_", debug_msg = "i  b   zeansidmvzui gzyms  gkqgciv", info_msg = "hsibb b kd   g   w ps rst   q "

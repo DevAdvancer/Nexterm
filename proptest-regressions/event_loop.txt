@@ -1,0 +1,9 @@
+# Seeds for failure cases proptest has generated in the past. It is
+# automatically read and these particular cases re-run before any
+# novel cases are generated.
+#
+# It is recommended to check this file in to source control so that
+# everyone who runs the test benefits from these saved cases.
+cc 6ec23bf18426eebca9a2a26629fd45fab4cf8b39a94f40a47439376c342e9459 # shrinks to target_fps = 49
+cc 21199c3bb3482d69f9ae2c339692628e6279fbe3a48fc58e82e4d3014cf12dc3 # shrinks to target_fps = 90
+cc 70ac1f609a35b495e4b6abe88181c6edf9170ed551dc5bb6341ff462294a8d6c # shrinks to target_fps = 52
